@@ -1,0 +1,1 @@
+"""Local snapshot cache storage."""

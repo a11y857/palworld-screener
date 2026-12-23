@@ -1,0 +1,5 @@
+palworld-save-tools>=0.24.0
+pyooz>=0.0.8
+numpy>=2.0.0
+Pillow>=10.0.0
+mss>=9.0.0

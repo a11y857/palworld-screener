@@ -1,0 +1,64 @@
+# Python virtual environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Personal game saves, runtime snapshots, ledgers & generated reports
+cache/
+output/
+*.sav
+*lock_history*.json
+latest_snapshot.json
+
+# Screenshots & evidence images (allow explicitly curated anonymized docs assets)
+*.png
+*.jpg
+*.jpeg
+!docs/assets/
+!docs/assets/*.png
+!docs/assets/*.jpg
+!docs/assets/*.jpeg
+!docs/assets/*.gif
+!docs/assets/*.webp
+
+# PyInstaller / packaging build artifacts & archives
+build/
+dist/
+*.zip
+*.7z
+*.rar
+
+# Media & video recordings
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.wav
+
+# Local configs & environment overrides
+.env
+.env.*
+*.local
+*.local.json
+settings.local.json
+
+# Temporary files & logs
+*.log
+*.tmp
+.*.tmp-*
+
+# IDE & OS metadata
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini

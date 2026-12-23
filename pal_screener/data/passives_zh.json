@@ -1,0 +1,2635 @@
+{
+  "passives": {
+    "AirDash_1": {
+      "name_zh": "空中冲刺+1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "空中冲刺+1"
+    },
+    "AirDash_2": {
+      "name_zh": "空中冲刺+2",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "空中冲刺+2"
+    },
+    "AirDash_3": {
+      "name_zh": "空中冲刺+3",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "空中冲刺+3"
+    },
+    "AirDash_4": {
+      "name_zh": "空中冲刺+4",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "空中冲刺+4"
+    },
+    "Alien": {
+      "name_zh": "未知生物细胞",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击力+10.0% 火属性伤害减少15.0% 雷属性伤害减少15.0%"
+    },
+    "Attack_ACC_up1": {
+      "name_zh": "提升攻击 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击 +5.0%"
+    },
+    "Attack_ACC_up1_Armor": {
+      "name_zh": "提升攻击(小) Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击 +3.0%"
+    },
+    "Attack_ACC_up1_Otomo_Only_Equip": {
+      "name_zh": "帕鲁攻击力增加 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击 +4.0%"
+    },
+    "Attack_ACC_up2": {
+      "name_zh": "提升攻击 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "攻击 +10.0%"
+    },
+    "Attack_ACC_up2_Armor": {
+      "name_zh": "提升攻击(小) Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "攻击 +6.0%"
+    },
+    "Attack_ACC_up2_Otomo_Only_Equip": {
+      "name_zh": "帕鲁攻击力增加 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "攻击 +8.0%"
+    },
+    "Attack_ACC_up3": {
+      "name_zh": "提升攻击 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +15.0%"
+    },
+    "Attack_ACC_up3_Armor": {
+      "name_zh": "提升攻击(小) Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +9.0%"
+    },
+    "Attack_ACC_up3_Otomo_Only_Equip": {
+      "name_zh": "帕鲁攻击力增加 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +12.0%"
+    },
+    "Attack_ACC_up4": {
+      "name_zh": "提升攻击 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "攻击 +20.0%"
+    },
+    "Attack_ACC_up4_Armor": {
+      "name_zh": "提升攻击(小) Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "攻击 +12.0%"
+    },
+    "Attack_ACC_up4_Otomo_Only_Equip": {
+      "name_zh": "帕鲁攻击力增加 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "攻击 +16.0%"
+    },
+    "AutoHPRegeneRate_Passive": {
+      "name_zh": "疗愈教练",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的生命值自然恢复量+5.0%"
+    },
+    "AvoidDurationUp_EquipSkill_2": {
+      "name_zh": "闪避无敌时间增加",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "AvoidDurationUp_EquipSkill +20.0%"
+    },
+    "BossDefeatReward_AmaterasuWolf_Dark": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_Anubis": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_BadCatgirl": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_BerryGoat_Dark": {
+      "name_zh": "增强草属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_BlackMetalDragon": {
+      "name_zh": "增强龙属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_BlackPuppy": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_BlueDragon": {
+      "name_zh": "增强水属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_BlueThunderHorse": {
+      "name_zh": "增强雷属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_BlueberryFairy": {
+      "name_zh": "增强草属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_CactusDoll": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_CaptainPenguin": {
+      "name_zh": "增强水属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_CatMage": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_CatVampire": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_CubeTurtle": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_CubeTurtle_Neutral": {
+      "name_zh": "增强无属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_DarkScorpion": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_DarkScorpion_Ground": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_DomeArmorDragon": {
+      "name_zh": "增强龙属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_ElecLizard": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_ElecPanda": {
+      "name_zh": "增强雷属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_ElecSnail": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_FairyDragon": {
+      "name_zh": "增强龙属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_FengyunDeeper": {
+      "name_zh": "增强无属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_FengyunDeeper_Electric": {
+      "name_zh": "增强雷属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_FireKirin": {
+      "name_zh": "增强火属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_FlameBuffalo": {
+      "name_zh": "增强火属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_FlowerDinosaur_Electric": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_FlowerDoll": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_FoxExorcist": {
+      "name_zh": "增强火属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_FoxMage": {
+      "name_zh": "增强火属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_GhostDragon": {
+      "name_zh": "增强龙属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_GhostRabbit": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_GoldenHorse": {
+      "name_zh": "增强地属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_GrassGolem": {
+      "name_zh": "增强草属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_GrassGolem_Dark": {
+      "name_zh": "增强暗属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_GrassMammoth": {
+      "name_zh": "增强草属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_GrassPanda_Electric": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_GrassRabbitMan": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_GrimGirl": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_HawkBird": {
+      "name_zh": "增强无属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_HerculesBeetle": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_HerculesBeetle_Ground": {
+      "name_zh": "增强地属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_Horus_Water": {
+      "name_zh": "增强水属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_IceFox": {
+      "name_zh": "增强冰属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_IceHorse": {
+      "name_zh": "增强冰属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_IceHorse_Dark": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_IceNarwhal": {
+      "name_zh": "增强冰属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_IceNarwhal_Fire": {
+      "name_zh": "增强火属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_JetDragon": {
+      "name_zh": "增强龙属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_KabukiMan": {
+      "name_zh": "增强火属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_KingAlpaca": {
+      "name_zh": "增强无属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_KingAlpaca_Ice": {
+      "name_zh": "增强冰属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_KingBahamut": {
+      "name_zh": "增强火属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_Kirin": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_Kitsunebi_Ice": {
+      "name_zh": "增强冰属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_LazyCatfish": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_LazyDragon_Electric": {
+      "name_zh": "增强龙属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_LilyQueen": {
+      "name_zh": "增强草属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_LilyQueen_Dark": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_LotusDragon": {
+      "name_zh": "增强水属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_Manticore": {
+      "name_zh": "增强火属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_MoonChild": {
+      "name_zh": "增强暗属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_MopKing": {
+      "name_zh": "增强冰属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_MushroomLady": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_Mutant": {
+      "name_zh": "增强无属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_MysteryMask": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_NaughtyCat": {
+      "name_zh": "增强无属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_NightBlueHorse": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_PinkRabbit_Grass": {
+      "name_zh": "增强草属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_PlantSlime": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_PoseidonOrca": {
+      "name_zh": "增强水属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_PurpleSpider": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_QueenBee": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_RaijinDaughter_Water": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_RockBeast": {
+      "name_zh": "增强地属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_RockBeast_Ice": {
+      "name_zh": "增强冰属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_Ronin": {
+      "name_zh": "增强火属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_SaintCentaur_1": {
+      "name_zh": "增强无属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_SaintCentaur_2": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_SakuraSaurus": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_SakuraSaurus_Water": {
+      "name_zh": "增强水属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_ScorpionMan_Electric": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_SkyDragon": {
+      "name_zh": "增强龙属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_Suzaku": {
+      "name_zh": "增强火属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_ThunderBird": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_ThunderFluffyBird": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_Umihebi": {
+      "name_zh": "增强水属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_VioletFairy": {
+      "name_zh": "增强草属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_VolcanicMonster": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_VolcanoDragon": {
+      "name_zh": "增强火属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_VolcanoDragon_Ice": {
+      "name_zh": "增强冰属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_WeaselDragon": {
+      "name_zh": "增强冰属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_Werewolf_Ice": {
+      "name_zh": "增强冰属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加3.0%"
+    },
+    "BossDefeatReward_WhiteDeer": {
+      "name_zh": "增强无属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_WhiteDeer_Dark": {
+      "name_zh": "增强暗属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_WhiteMoth": {
+      "name_zh": "增强冰属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_WhiteShieldDragon": {
+      "name_zh": "增强龙属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_WhiteTiger_Ground": {
+      "name_zh": "增强地属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加2.0%"
+    },
+    "BossDefeatReward_WingGolem": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "BossDefeatReward_Yeti_Grass": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "CaptureLevel_Up_1": {
+      "name_zh": "捕获力强化+1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "捕获力 +1.0"
+    },
+    "CaptureLevel_Up_2": {
+      "name_zh": "捕获力强化+2",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "捕获力 +2.0"
+    },
+    "CaptureLevel_Up_3": {
+      "name_zh": "捕获力强化+3",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "捕获力 +3.0"
+    },
+    "CaptureLevel_Up_4": {
+      "name_zh": "捕获力强化+4",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "捕获力 +4.0"
+    },
+    "CaptureLevel_Up_5": {
+      "name_zh": "捕获力强化+5",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "捕获力 +5.0"
+    },
+    "CaptureLevel_Up_6": {
+      "name_zh": "捕获力强化+6",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "捕获力 +6.0"
+    },
+    "CollectItem_Berries": {
+      "name_zh": "采摘野莓",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CollectItem_Egg": {
+      "name_zh": "产蛋",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CollectItem_Milk": {
+      "name_zh": "产牛奶",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CollectItem_Money": {
+      "name_zh": "招财猫",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CollectItem_Sweets": {
+      "name_zh": "生产点心",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CollectItem_Wool_Alpaca": {
+      "name_zh": "产羊毛",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CollectItem_Wool_SheepBall": {
+      "name_zh": "产羊毛",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CollectItem_Wool_WhiteMoth": {
+      "name_zh": "丝织",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "CoolTimeReduction_Down_1": {
+      "name_zh": "慢性子",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "主动技能的冷却时间延长-15.0%"
+    },
+    "CoolTimeReduction_Up_1": {
+      "name_zh": "沉着冷静",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "主动技能的冷却时间缩短30.0% 攻击+10.0%"
+    },
+    "CoolTimeReduction_Up_2": {
+      "name_zh": "急性子",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "主动技能的冷却时间缩短15.0%"
+    },
+    "CoolTimeReduction_Up_3": {
+      "name_zh": "疾风怒涛",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "主动技能的冷却时间缩短0.0% 攻击+0.0%"
+    },
+    "CraftSpeed_down1": {
+      "name_zh": "笨手笨脚",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "工作速度 -10.0%"
+    },
+    "CraftSpeed_down2": {
+      "name_zh": "偷懒成瘾",
+      "tier": "red",
+      "rank": -3,
+      "effect_zh": "工作速度 -30.0%"
+    },
+    "CraftSpeed_up1": {
+      "name_zh": "认真",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "工作速度 +20.0%"
+    },
+    "CraftSpeed_up2": {
+      "name_zh": "工匠精神",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "工作速度 +50.0%"
+    },
+    "CraftSpeed_up3": {
+      "name_zh": "卓绝技艺",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "工作速度 +75.0%"
+    },
+    "Defense_ACC_up1_Otomo_Only_Equip": {
+      "name_zh": "帕鲁防御力增加 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "防御 +5.0%"
+    },
+    "Defense_ACC_up2_Otomo_Only_Equip": {
+      "name_zh": "帕鲁防御力增加 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "防御 +10.0%"
+    },
+    "Defense_ACC_up3_Otomo_Only_Equip": {
+      "name_zh": "帕鲁防御力增加 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "防御 +15.0%"
+    },
+    "Defense_ACC_up4_Otomo_Only_Equip": {
+      "name_zh": "帕鲁防御力增加 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "防御 +20.0%"
+    },
+    "Deffence_down1": {
+      "name_zh": "弱不禁风",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "防御 -10.0%"
+    },
+    "Deffence_down2": {
+      "name_zh": "骨质疏松",
+      "tier": "red",
+      "rank": -3,
+      "effect_zh": "防御 -20.0%"
+    },
+    "Deffence_up1": {
+      "name_zh": "坚硬皮肤",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "防御 +10.0%"
+    },
+    "Deffence_up2": {
+      "name_zh": "顽强肉体",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "防御力+20.0% 免疫硬直"
+    },
+    "Deffence_up2_2": {
+      "name_zh": "重量级",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "防御力+20.0% 免疫击退"
+    },
+    "Deffence_up3": {
+      "name_zh": "金刚之躯",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "防御力+30.0% 免疫硬直 免疫击退"
+    },
+    "Defuser_ExplosiveSpore_EquipSkill": {
+      "name_zh": "爆炸伤害无效",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "Defuser_ExplosiveSpore +1.0 ExplosionResist +100.0%"
+    },
+    "DesertBoss": {
+      "name_zh": "治外法权",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "改善交易价格+25.0%（不可叠加） 与他并肩作战时，一切犯罪行为均被视为合法"
+    },
+    "ElectricBoss": {
+      "name_zh": "烈焰之心",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "陷入点燃状态时，生命值会快速恢复 玩家每跳舞1秒， 阿克塞尔的攻击力和防御力+3.0% 该效果最多可累积30层 距离上次累积超过10秒后，每秒减少3层"
+    },
+    "ElementBoost_Aqua_1_PAL": {
+      "name_zh": "喜欢戏水",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Aqua_2_PAL": {
+      "name_zh": "海皇",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "水属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Dark_1_BossDefeat": {
+      "name_zh": "增强暗属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Dark_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁暗属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Dark_1_PAL": {
+      "name_zh": "夜幕",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Dark_2_BossDefeat": {
+      "name_zh": "增强暗属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Dark_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁暗属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "暗属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Dark_2_PAL": {
+      "name_zh": "冥王",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "暗属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Dark_3_BossDefeat": {
+      "name_zh": "增强暗属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Dark_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁暗属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "暗属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Dark_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁暗属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "暗属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Dragon_1_BossDefeat": {
+      "name_zh": "增强龙属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Dragon_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁龙属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Dragon_1_PAL": {
+      "name_zh": "龙之血脉",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Dragon_2_BossDefeat": {
+      "name_zh": "增强龙属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Dragon_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁龙属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "龙属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Dragon_2_PAL": {
+      "name_zh": "神龙",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "龙属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Dragon_3_BossDefeat": {
+      "name_zh": "增强龙属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Dragon_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁龙属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "龙属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Dragon_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁龙属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "龙属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Earth_1_BossDefeat": {
+      "name_zh": "增强地属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Earth_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁地属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Earth_1_PAL": {
+      "name_zh": "大地之力",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Earth_2_BossDefeat": {
+      "name_zh": "增强地属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Earth_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁地属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "地属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Earth_2_PAL": {
+      "name_zh": "岩帝",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "地属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Earth_3_BossDefeat": {
+      "name_zh": "增强地属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Earth_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁地属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "地属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Earth_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁地属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "地属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Electricity_1_BossDefeat": {
+      "name_zh": "增强雷属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Electricity_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁雷属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Electricity_2_BossDefeat": {
+      "name_zh": "增强雷属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Electricity_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁雷属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "雷属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Electricity_3_BossDefeat": {
+      "name_zh": "增强雷属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Electricity_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁雷属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "雷属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Electricity_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁雷属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "雷属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Fire_1_BossDefeat": {
+      "name_zh": "增强火属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Fire_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁火属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Fire_1_PAL": {
+      "name_zh": "喜欢玩火",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Fire_2_BossDefeat": {
+      "name_zh": "增强火属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Fire_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁火属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "火属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Fire_2_PAL": {
+      "name_zh": "炎帝",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "火属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Fire_3_BossDefeat": {
+      "name_zh": "增强火属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Fire_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁火属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "火属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Fire_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁火属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "火属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Ice_1_BossDefeat": {
+      "name_zh": "增强冰属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Ice_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁冰属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Ice_1_PAL": {
+      "name_zh": "冷血",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Ice_2_BossDefeat": {
+      "name_zh": "增强冰属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Ice_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁冰属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "冰属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Ice_2_PAL": {
+      "name_zh": "冰帝",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "冰属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Ice_3_BossDefeat": {
+      "name_zh": "增强冰属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Ice_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁冰属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "冰属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Ice_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁冰属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "冰属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Leaf_1_BossDefeat": {
+      "name_zh": "增强草属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Leaf_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁草属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Leaf_1_PAL": {
+      "name_zh": "草木馨香",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Leaf_2_BossDefeat": {
+      "name_zh": "增强草属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Leaf_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁草属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "草属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Leaf_2_PAL": {
+      "name_zh": "精灵王",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "草属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Leaf_3_BossDefeat": {
+      "name_zh": "增强草属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Leaf_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁草属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "草属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Leaf_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁草属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "草属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Normal_1_BossDefeat": {
+      "name_zh": "增强无属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Normal_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁无属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Normal_1_PAL": {
+      "name_zh": "禅境",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Normal_2_BossDefeat": {
+      "name_zh": "增强无属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Normal_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁无属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "无属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Normal_2_PAL": {
+      "name_zh": "圣天",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "无属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Normal_3_BossDefeat": {
+      "name_zh": "增强无属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Normal_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁无属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "无属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Normal_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁无属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "无属性攻击伤害增加20.0%"
+    },
+    "ElementBoost_Thunder_1_PAL": {
+      "name_zh": "电容",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性攻击伤害增加10.0%"
+    },
+    "ElementBoost_Thunder_2_PAL": {
+      "name_zh": "雷帝",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "雷属性攻击伤害增加30.0%"
+    },
+    "ElementBoost_Water_1_BossDefeat": {
+      "name_zh": "增强水属性伤害 小",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加1.0%"
+    },
+    "ElementBoost_Water_1_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁水属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加6.0%"
+    },
+    "ElementBoost_Water_2_BossDefeat": {
+      "name_zh": "增强水属性伤害 中",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加2.0%"
+    },
+    "ElementBoost_Water_2_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁水属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "水属性攻击伤害增加12.0%"
+    },
+    "ElementBoost_Water_3_BossDefeat": {
+      "name_zh": "增强水属性伤害 大",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性攻击伤害增加3.0%"
+    },
+    "ElementBoost_Water_3_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁水属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "水属性攻击伤害增加18.0%"
+    },
+    "ElementBoost_Water_4_Otomo_Only_Equip": {
+      "name_zh": "增强帕鲁水属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "水属性攻击伤害增加20.0%"
+    },
+    "ElementResist_Aqua_1": {
+      "name_zh": "减轻水属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性伤害减少15.0%"
+    },
+    "ElementResist_Aqua_1_PAL": {
+      "name_zh": "防水性能",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水属性伤害减少10.0%"
+    },
+    "ElementResist_Aqua_2": {
+      "name_zh": "减轻水属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "水属性伤害减少25.0%"
+    },
+    "ElementResist_Aqua_3": {
+      "name_zh": "减轻水属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "水属性伤害减少30.0%"
+    },
+    "ElementResist_Aqua_4": {
+      "name_zh": "减轻水属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "水属性伤害减少35.0%"
+    },
+    "ElementResist_Dark_1": {
+      "name_zh": "减轻暗属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性伤害减少15.0%"
+    },
+    "ElementResist_Dark_1_PAL": {
+      "name_zh": "阳光开朗",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "暗属性伤害减少10.0%"
+    },
+    "ElementResist_Dark_2": {
+      "name_zh": "减轻暗属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "暗属性伤害减少25.0%"
+    },
+    "ElementResist_Dark_3": {
+      "name_zh": "减轻暗属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "暗属性伤害减少30.0%"
+    },
+    "ElementResist_Dark_4": {
+      "name_zh": "减轻暗属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "暗属性伤害减少35.0%"
+    },
+    "ElementResist_Dragon_1": {
+      "name_zh": "减轻龙属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性伤害减少15.0%"
+    },
+    "ElementResist_Dragon_1_PAL": {
+      "name_zh": "屠龙者",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "龙属性伤害减少10.0%"
+    },
+    "ElementResist_Dragon_2": {
+      "name_zh": "减轻龙属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "龙属性伤害减少25.0%"
+    },
+    "ElementResist_Dragon_3": {
+      "name_zh": "减轻龙属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "龙属性伤害减少30.0%"
+    },
+    "ElementResist_Dragon_4": {
+      "name_zh": "减轻龙属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "龙属性伤害减少35.0%"
+    },
+    "ElementResist_Earth_1": {
+      "name_zh": "减轻地属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性伤害减少15.0%"
+    },
+    "ElementResist_Earth_1_PAL": {
+      "name_zh": "抗震结构",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "地属性伤害减少10.0%"
+    },
+    "ElementResist_Earth_2": {
+      "name_zh": "减轻地属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "地属性伤害减少25.0%"
+    },
+    "ElementResist_Earth_3": {
+      "name_zh": "减轻地属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "地属性伤害减少30.0%"
+    },
+    "ElementResist_Earth_4": {
+      "name_zh": "减轻地属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "地属性伤害减少35.0%"
+    },
+    "ElementResist_Fire_1": {
+      "name_zh": "减轻火属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性伤害减少15.0%"
+    },
+    "ElementResist_Fire_1_PAL": {
+      "name_zh": "拥抱烈日",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "火属性伤害减少10.0%"
+    },
+    "ElementResist_Fire_2": {
+      "name_zh": "减轻火属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "火属性伤害减少25.0%"
+    },
+    "ElementResist_Fire_3": {
+      "name_zh": "减轻火属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "火属性伤害减少30.0%"
+    },
+    "ElementResist_Fire_4": {
+      "name_zh": "减轻火属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "火属性伤害减少35.0%"
+    },
+    "ElementResist_Ice_1": {
+      "name_zh": "减轻冰属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性伤害减少15.0%"
+    },
+    "ElementResist_Ice_1_PAL": {
+      "name_zh": "高温体质",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "冰属性伤害减少10.0%"
+    },
+    "ElementResist_Ice_2": {
+      "name_zh": "减轻冰属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "冰属性伤害减少25.0%"
+    },
+    "ElementResist_Ice_3": {
+      "name_zh": "减轻冰属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "冰属性伤害减少30.0%"
+    },
+    "ElementResist_Ice_4": {
+      "name_zh": "减轻冰属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "冰属性伤害减少35.0%"
+    },
+    "ElementResist_Leaf_1": {
+      "name_zh": "减轻草属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性伤害减少15.0%"
+    },
+    "ElementResist_Leaf_1_PAL": {
+      "name_zh": "除草效果",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "草属性伤害减少10.0%"
+    },
+    "ElementResist_Leaf_2": {
+      "name_zh": "减轻草属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "草属性伤害减少25.0%"
+    },
+    "ElementResist_Leaf_3": {
+      "name_zh": "减轻草属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "草属性伤害减少30.0%"
+    },
+    "ElementResist_Leaf_4": {
+      "name_zh": "减轻草属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "草属性伤害减少35.0%"
+    },
+    "ElementResist_Normal_1": {
+      "name_zh": "减轻无属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性伤害减少15.0%"
+    },
+    "ElementResist_Normal_1_PAL": {
+      "name_zh": "一反常态",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "无属性伤害减少10.0%"
+    },
+    "ElementResist_Normal_2": {
+      "name_zh": "减轻无属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "无属性伤害减少25.0%"
+    },
+    "ElementResist_Normal_3": {
+      "name_zh": "减轻无属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "无属性伤害减少30.0%"
+    },
+    "ElementResist_Normal_4": {
+      "name_zh": "减轻无属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "无属性伤害减少35.0%"
+    },
+    "ElementResist_Thunder_1": {
+      "name_zh": "减轻雷属性伤害 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性伤害减少15.0%"
+    },
+    "ElementResist_Thunder_1_PAL": {
+      "name_zh": "绝缘体",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "雷属性伤害减少10.0%"
+    },
+    "ElementResist_Thunder_2": {
+      "name_zh": "减轻雷属性伤害 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "雷属性伤害减少25.0%"
+    },
+    "ElementResist_Thunder_3": {
+      "name_zh": "减轻雷属性伤害 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "雷属性伤害减少30.0%"
+    },
+    "ElementResist_Thunder_4": {
+      "name_zh": "减轻雷属性伤害 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "雷属性伤害减少35.0%"
+    },
+    "EternalFlame": {
+      "name_zh": "永炎",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "火属性攻击伤害增加30.0% 雷属性攻击伤害增加30.0%"
+    },
+    "ForestBoss": {
+      "name_zh": "保护执行",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "对帕鲁造成的伤害-999.0% 对人类造成的伤害+150.0%"
+    },
+    "FriendshipPoint_Increase_EquipSkill": {
+      "name_zh": "队伍帕鲁信赖度的上升量增加",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "信赖度 +50.0%"
+    },
+    "FullStomach_Down_1_BossDefeat": {
+      "name_zh": "FullStomach_Down_1_BossDefeat",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "减少饱腹度下降速度<NumBlue_13>+10.0%</>"
+    },
+    "GYM_BlackGriffon_otomo": {
+      "name_zh": "生物改造",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "SAN值不会下降 若他在队伍中，手术费用-50%（不可叠加） 若他在据点里，分派到配种牧场的帕鲁产蛋速度+50.0%（不可叠加）"
+    },
+    "GYM_BlueSkyDragon_otomo": {
+      "name_zh": "天衣无缝",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "免疫所有异常状态 受到的所有属性伤害减少15.0% 移动速度提升+20.0% 最大耐力+50.0%"
+    },
+    "GYM_ElecPanda_Otomo": {
+      "name_zh": "动手吧！",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "使用伙伴技能攻击时，攻击力和防御力+50.0% 若她在队伍中，击败敌人时，有10%的概率掉落金币（不可叠加）"
+    },
+    "GYM_Horus_otomo": {
+      "name_zh": "沙域之主",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "若他在队伍中，通缉犯讨伐证明的掉落量+100.0%（不可叠加） 与他并肩作战时，一切犯罪行为均被视为合法"
+    },
+    "GYM_LilyQueen_otomo": {
+      "name_zh": "慈爱鼓舞",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "发动伙伴技能时，恢复目标的攻击力在30秒内+50.0%"
+    },
+    "GYM_MoonQueen_otomo": {
+      "name_zh": "狂花碎月",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "夜晚期间，玩家的移动速度+15.0%（不可叠加） 玩家的近战攻击伤害+20.0%（不可叠加） 玩家的近战攻击速度+20.0%（不可叠加）"
+    },
+    "GYM_NAME_Desert": {
+      "name_zh": "帕洛斯群岛自卫队干部",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +20.0% MoveSpeed +10.0%"
+    },
+    "GYM_NAME_Forest": {
+      "name_zh": "帕鲁保护团体 创始人",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +20.0% MoveSpeed +10.0%"
+    },
+    "GYM_NAME_Meadow": {
+      "name_zh": "雷恩盗猎团的干部",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击+20.0% 移动速度提升+10.0%"
+    },
+    "GYM_NAME_Sakurajima": {
+      "name_zh": "月花众的首领",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +20.0% MoveSpeed +10.0%"
+    },
+    "GYM_NAME_Snow": {
+      "name_zh": "帕鲁基因研究部队 队长",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +20.0% MoveSpeed +10.0%"
+    },
+    "GYM_NAME_Viking": {
+      "name_zh": "天坠之民 首领",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +20.0% MoveSpeed +10.0%"
+    },
+    "GYM_NAME_Volcano": {
+      "name_zh": "永炎同心会 灵魂领袖",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +20.0% MoveSpeed +10.0%"
+    },
+    "GYM_ThunderDragonMan_otomo": {
+      "name_zh": "极限脉动",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "免疫点燃伤害 玩家每跳舞1秒， 阿克塞尔 & 波鲁杰克斯的攻击力和防御力+1.0% 该效果最多可累积30层 距离上次累积超过10秒后，每秒减少3层"
+    },
+    "GrassBoss": {
+      "name_zh": "交出来！",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "若她在队伍中，击败敌人时，道具掉落量+30.0%（不可叠加） 若她在队伍中，击败敌人时，有10%的概率掉落金币（不可叠加）"
+    },
+    "HP_ACC_up1": {
+      "name_zh": "提升生命值 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "最大HP +10.0%"
+    },
+    "HP_ACC_up2": {
+      "name_zh": "提升生命值 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "最大HP +15.0%"
+    },
+    "HP_ACC_up3": {
+      "name_zh": "提升生命值 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "最大HP +20.0%"
+    },
+    "HP_ACC_up4": {
+      "name_zh": "提升生命值 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "最大HP +25.0%"
+    },
+    "Invader": {
+      "name_zh": "侵略者",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "暗属性攻击伤害增加30.0% 龙属性攻击伤害增加30.0%"
+    },
+    "Invalid_ToxicGas_EquipSkill": {
+      "name_zh": "腐雾伤害无效",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "InvalidToxicGas"
+    },
+    "JumpCount_Increase1": {
+      "name_zh": "连续跳跃次数+1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "连续跳跃次数+1"
+    },
+    "JumpCount_Increase2": {
+      "name_zh": "连续跳跃次数+2",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "连续跳跃次数+2"
+    },
+    "JumpCount_Increase3": {
+      "name_zh": "连续跳跃次数+3",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "连续跳跃次数+3"
+    },
+    "JumpPower_Increase": {
+      "name_zh": "跳跃力强化",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "跳跃力强化"
+    },
+    "Legend": {
+      "name_zh": "传说",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "攻击+20.0% 防御+20.0% 移动速度提升+20.0%"
+    },
+    "MaxInventoryWeight_up": {
+      "name_zh": "提升负重上限 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "负重上限 +50.0%"
+    },
+    "MaxInventoryWeight_up2": {
+      "name_zh": "提升负重上限 Lv2",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "负重上限 +150.0%"
+    },
+    "MaxInventoryWeight_up3": {
+      "name_zh": "提升负重上限 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "负重上限 +200.0%"
+    },
+    "MaxInventoryWeight_up_Equip_1": {
+      "name_zh": "提升负重上限 Lv1",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "负重上限 +50.0%"
+    },
+    "MaxInventoryWeight_up_Equip_2": {
+      "name_zh": "提升负重上限 Lv2",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "负重上限 +100.0%"
+    },
+    "MaxInventoryWeight_up_Equip_3": {
+      "name_zh": "提升负重上限 Lv3",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "负重上限 +200.0%"
+    },
+    "MaxInventoryWeight_up_Equip_4": {
+      "name_zh": "提升负重上限 Lv4",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "负重上限 +300.0%"
+    },
+    "MiniNushi": {
+      "name_zh": "大猎物",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "水属性攻击伤害增加5.0% 冰属性攻击伤害增加5.0% 防御+5.0%"
+    },
+    "MoveSpeed_up_1": {
+      "name_zh": "灵活",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "移动速度提升+10.0%"
+    },
+    "MoveSpeed_up_2": {
+      "name_zh": "运动健将",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "移动速度提升+20.0%"
+    },
+    "MoveSpeed_up_3": {
+      "name_zh": "神速",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "移动速度提升+30.0%"
+    },
+    "MutationPal_Babysitter": {
+      "name_zh": "育婴师",
+      "tier": "rainbow",
+      "rank": 6,
+      "effect_zh": "在据点内时，分派到配种牧场的帕鲁的 产蛋速度+30.0%，孵化速度+30.0%"
+    },
+    "MutationPal_ExplosionResist": {
+      "name_zh": "重装甲",
+      "tier": "rainbow",
+      "rank": 6,
+      "effect_zh": "免疫爆炸伤害"
+    },
+    "MutationPal_Immortal": {
+      "name_zh": "不死之身",
+      "tier": "rainbow",
+      "rank": 6,
+      "effect_zh": "造成伤害时将恢复等同于伤害量5.0%的生命值 帕鲁生命值自然恢复量+100.0% 攻击力+15.0%"
+    },
+    "MutationPal_Mutant": {
+      "name_zh": "特殊体质",
+      "tier": "rainbow",
+      "rank": 6,
+      "effect_zh": "帕鲁和玩家的生命值自然恢复量+50.0% 防御力+25.0% 免疫中毒伤害 免疫灼烧伤害"
+    },
+    "NightOwl": {
+      "name_zh": "夜猫子",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "因为总是熬夜，白天常常睡午觉。"
+    },
+    "Nocturnal": {
+      "name_zh": "不眠",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "即使到夜晚也不会睡觉，会一直工作。"
+    },
+    "NonKilling": {
+      "name_zh": "手下留情",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "和平主义者。 使攻击目标的生命值不会小于1。"
+    },
+    "Noukin": {
+      "name_zh": "脑筋",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "攻击 +30.0% 工作速度 -50.0%"
+    },
+    "Nushi": {
+      "name_zh": "湖之主",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "水属性攻击伤害增加20.0% 冰属性攻击伤害增加20.0% 防御+20.0%"
+    },
+    "OctaviaArmorVampire": {
+      "name_zh": "血液燃料",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "造成伤害时将恢复等同于伤害量1.0%的生命值"
+    },
+    "PAL_ALLAttack_down1": {
+      "name_zh": "胆小",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "攻击 -10.0%"
+    },
+    "PAL_ALLAttack_down2": {
+      "name_zh": "消极主义者",
+      "tier": "red",
+      "rank": -3,
+      "effect_zh": "攻击 -20.0%"
+    },
+    "PAL_ALLAttack_up1": {
+      "name_zh": "勇敢",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击 +10.0%"
+    },
+    "PAL_ALLAttack_up2": {
+      "name_zh": "凶猛",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "攻击 +20.0%"
+    },
+    "PAL_ALLAttack_up3": {
+      "name_zh": "鬼神",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "攻击 +30.0% 防御 +5.0%"
+    },
+    "PAL_CorporateSlave": {
+      "name_zh": "社畜",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "工作速度 +30.0% 攻击 -30.0%"
+    },
+    "PAL_FullStomach_Down_1": {
+      "name_zh": "小胃",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "减少饱腹度下降速度<NumBlue_13>+10.0%</>"
+    },
+    "PAL_FullStomach_Down_2": {
+      "name_zh": "节食大师",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "减少饱腹度下降速度<NumBlue_13>+15.0%</>"
+    },
+    "PAL_FullStomach_Down_3": {
+      "name_zh": "极限绝食",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "减少饱腹度下降速度<NumBlue_13>+20.0%</>"
+    },
+    "PAL_FullStomach_Up_1": {
+      "name_zh": "贪吃",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "增加饱腹度下降速度<NumRed_13>+10.0%</>"
+    },
+    "PAL_FullStomach_Up_2": {
+      "name_zh": "无底之胃",
+      "tier": "red",
+      "rank": -2,
+      "effect_zh": "增加饱腹度下降速度<NumRed_13>+15.0%</>"
+    },
+    "PAL_Sanity_Down_1": {
+      "name_zh": "积极思维",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "减少SAN值下降速度<NumBlue_13>+10.0%</>"
+    },
+    "PAL_Sanity_Down_2": {
+      "name_zh": "工作狂",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "减少SAN值下降速度<NumBlue_13>+15.0%</>"
+    },
+    "PAL_Sanity_Down_3": {
+      "name_zh": "明镜止水",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "减少SAN值下降速度<NumBlue_13>+20.0%</>"
+    },
+    "PAL_Sanity_Up_1": {
+      "name_zh": "情绪不稳",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "增加SAN值下降速度<NumRed_13>+10.0%</>"
+    },
+    "PAL_Sanity_Up_2": {
+      "name_zh": "毁灭欲望",
+      "tier": "red",
+      "rank": -2,
+      "effect_zh": "增加SAN值下降速度<NumRed_13>+15.0%</>"
+    },
+    "PAL_SpiritualInst": {
+      "name_zh": "精神不稳定",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "工作速度 -10.0% 防御 -10.0%"
+    },
+    "PAL_conceited": {
+      "name_zh": "自恋狂",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "工作速度 +10.0% 防御 -10.0%"
+    },
+    "PAL_masochist": {
+      "name_zh": "受虐狂",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "防御 +15.0% 攻击 -15.0%"
+    },
+    "PAL_oraora": {
+      "name_zh": "强势",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击 +10.0% 防御 -10.0%"
+    },
+    "PAL_rude": {
+      "name_zh": "粗暴",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击 +15.0% 工作速度 -10.0%"
+    },
+    "PAL_sadist": {
+      "name_zh": "虐待狂",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "攻击 +15.0% 防御 -15.0%"
+    },
+    "PalExp_Increase_1_Otomo_Only_Equip": {
+      "name_zh": "帕鲁经验获取增加 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "PalExp_Increase +30.0%"
+    },
+    "PalExp_Increase_2_Otomo_Only_Equip": {
+      "name_zh": "帕鲁经验获取增加 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "PalExp_Increase +40.0%"
+    },
+    "PalExp_Increase_3_Otomo_Only_Equip": {
+      "name_zh": "帕鲁经验获取增加 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "PalExp_Increase +50.0%"
+    },
+    "PlayerSP_DecreaseRate_Passive": {
+      "name_zh": "防过劳帮手",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的耐力消耗量减缓+5.0%"
+    },
+    "Rare": {
+      "name_zh": "稀有",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "攻击 +15.0% 防御 +15.0% 工作速度 +20.0%"
+    },
+    "ReloadSpeedUp_Passive": {
+      "name_zh": "装填大师",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的装填速度提升+4.0%"
+    },
+    "RideJumpCount_Increase1": {
+      "name_zh": "身轻如燕",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "骑乘期间连续跳跃次数+1"
+    },
+    "RideJumpCount_Increase2": {
+      "name_zh": "凌空微步",
+      "tier": "rainbow",
+      "rank": 6,
+      "effect_zh": "骑乘期间连续跳跃次数+2"
+    },
+    "SakurajimaBoss": {
+      "name_zh": "月花美刃",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "夜晚期间，玩家的移动速度+15.0%（不可叠加） 与她并肩作战时，玩家的近战攻击 不消耗耐力，且必定造成暴击"
+    },
+    "SalePrice_Down_1": {
+      "name_zh": "寒酸",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "交易价格恶化-10.0%"
+    },
+    "SalePrice_Up_1": {
+      "name_zh": "高贵",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "改善交易价格+5.0%"
+    },
+    "SalePrice_Up_2": {
+      "name_zh": "贵族",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "改善交易价格+3.0%"
+    },
+    "Salvation": {
+      "name_zh": "救世主",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "无属性攻击伤害增加30.0% 草属性攻击伤害增加30.0%"
+    },
+    "SelfDeathAddItemDrop_up_1": {
+      "name_zh": "小小心意",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "该帕鲁道具掉落量+15.0%"
+    },
+    "SelfDeathAddItemDrop_up_2": {
+      "name_zh": "奉献精神",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "该帕鲁道具掉落量+50.0%"
+    },
+    "SelfDeathAddItemDrop_up_3": {
+      "name_zh": "慷慨就义",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "该帕鲁道具掉落量+100.0%"
+    },
+    "SnowBoss": {
+      "name_zh": "基因改造",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "SAN值不会下降 若他在队伍中，研究速度+30.0%（不可叠加） 若他在据点里，突变概率+2.0%（不可叠加）"
+    },
+    "SnowTigerBeastman_otomo": {
+      "name_zh": "矢志不移",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "免疫硬直 免疫击退 使用伙伴技能攻击时，比约恩 & 霜牙王的攻击力和防御力在15秒内+30.0%（不可叠加）"
+    },
+    "SorajimaBoss": {
+      "name_zh": "澄心如镜",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "免疫所有异常状态 自然恢复速度+500.0% 生命值越高，造成的伤害越高（最高+50.0%）"
+    },
+    "SphereModule_Curve": {
+      "name_zh": "投掷曲线+1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "SphereModule_Curve2": {
+      "name_zh": "滑球模块",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "SphereModule_Heavy": {
+      "name_zh": "帕鲁球重量+1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "SphereModule_Homing": {
+      "name_zh": "追踪模块",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "SphereModule_Sniper": {
+      "name_zh": "投掷距离+1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "SphereModule_Sniper2": {
+      "name_zh": "投掷距离+2",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": ""
+    },
+    "Stamina_Down_1": {
+      "name_zh": "家里蹲",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "最大耐力-25.0% ※此效果仅对可骑乘的帕鲁有效。"
+    },
+    "Stamina_Up_1": {
+      "name_zh": "无限精力",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "最大耐力+50.0% ※此效果仅对可骑乘的帕鲁有效。"
+    },
+    "Stamina_Up_2": {
+      "name_zh": "健康宝宝",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "最大耐力+25.0% ※此效果仅对可骑乘的帕鲁有效。"
+    },
+    "Stamina_Up_3": {
+      "name_zh": "永动机",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "最大耐力+75.0% ※此效果仅对可骑乘的帕鲁有效。"
+    },
+    "StonDrop_Boost_1": {
+      "name_zh": "提升采矿量 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "石材/矿石掉落量稍微增加"
+    },
+    "StonDrop_Boost_2": {
+      "name_zh": "提升采矿量 Lv2",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "石材/矿石掉落量增加"
+    },
+    "StonDrop_Boost_3": {
+      "name_zh": "提升采矿量 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "石材/矿石掉落量显著增加"
+    },
+    "StonDrop_Boost_4": {
+      "name_zh": "提升采矿量 Lv4",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "石材/矿石掉落量大量增加"
+    },
+    "StonDrop_Boost_5": {
+      "name_zh": "提升采矿量 Lv5",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "石材/矿石掉落量极大量增加"
+    },
+    "StonWoodDrop_Boost": {
+      "name_zh": "挖掘/采伐量增加",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "木材/石材/矿石掉落量大量增加"
+    },
+    "SwimSpeed_up_1": {
+      "name_zh": "悠然泳姿",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "水上移动速度提升+30.0%"
+    },
+    "SwimSpeed_up_2": {
+      "name_zh": "游泳健将",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "水上移动速度提升+40.0%"
+    },
+    "SwimSpeed_up_3": {
+      "name_zh": "破浪王者",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "水上移动速度提升+50.0%"
+    },
+    "TemperatureResist_Cold1": {
+      "name_zh": "耐寒 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "TemperatureResist_Cold +1.0"
+    },
+    "TemperatureResist_Cold2": {
+      "name_zh": "耐寒 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "TemperatureResist_Cold +2.0"
+    },
+    "TemperatureResist_Cold3": {
+      "name_zh": "耐寒 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "TemperatureResist_Cold +3.0"
+    },
+    "TemperatureResist_Heat1": {
+      "name_zh": "耐暑 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "TemperatureResist_Heat +1.0"
+    },
+    "TemperatureResist_Heat1Cold1": {
+      "name_zh": "耐暑 Lv1 / 耐寒 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "TemperatureResist_Cold +1.0 TemperatureResist_Heat +1.0"
+    },
+    "TemperatureResist_Heat2": {
+      "name_zh": "耐暑 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "TemperatureResist_Heat +2.0"
+    },
+    "TemperatureResist_Heat2Cold2": {
+      "name_zh": "耐暑 Lv2 / 耐寒 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "TemperatureResist_Cold +2.0 TemperatureResist_Heat +2.0"
+    },
+    "TemperatureResist_Heat3": {
+      "name_zh": "耐暑 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "TemperatureResist_Heat +3.0"
+    },
+    "TemperatureResist_Heat3Cold3": {
+      "name_zh": "耐暑 Lv3 / 耐寒 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "TemperatureResist_Cold +3.0 TemperatureResist_Heat +3.0"
+    },
+    "Test_PalEgg_HatchingSpeed_Up": {
+      "name_zh": "博爱主义者",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "当分配到配种牧场时，产出蛋的速度将加快100.0%。"
+    },
+    "TrainerATK_UP_1": {
+      "name_zh": "突袭指挥官",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的攻击提升10.0%"
+    },
+    "TrainerDEF_UP_1": {
+      "name_zh": "铁壁军师",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的防御提升10.0%"
+    },
+    "TrainerLogging_up1": {
+      "name_zh": "采伐领袖",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的采伐速度提升25.0%"
+    },
+    "TrainerMining_up1": {
+      "name_zh": "矿山首领",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的挖掘速度提升25.0%"
+    },
+    "TrainerWorkSpeed_UP_1": {
+      "name_zh": "啦啦队",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "玩家的工作速度提升25.0%"
+    },
+    "Vampire": {
+      "name_zh": "吸血鬼",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "造成伤害时将恢复等同于伤害量5.0%的生命值 即使到夜晚也不会睡觉，可以一直工作。"
+    },
+    "VikingBoss": {
+      "name_zh": "不屈不挠",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "免疫硬直 免疫击退 受到致命伤害时，会以1点生命值存活，并进入持续10秒的无敌状态，期间攻击力+100.0% 效果结束后陷入濒死状态"
+    },
+    "Witch": {
+      "name_zh": "魔女",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "暗属性攻击伤害增加30.0% 冰属性攻击伤害增加30.0%"
+    },
+    "WoodDrop_Boost_1": {
+      "name_zh": "提升伐木量 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "木材掉落量稍微增加"
+    },
+    "WoodDrop_Boost_2": {
+      "name_zh": "提升伐木量 Lv2",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "木材掉落量增加"
+    },
+    "WoodDrop_Boost_3": {
+      "name_zh": "提升伐木量 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "木材掉落量显著增加"
+    },
+    "WoodDrop_Boost_4": {
+      "name_zh": "提升伐木量 Lv4",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "木材掉落量大量增加"
+    },
+    "WoodDrop_Boost_5": {
+      "name_zh": "提升伐木量 Lv5",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "木材掉落量极大量增加"
+    },
+    "WorkSpeed_ACC_up1": {
+      "name_zh": "高速工作 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "工作速度 +10.0%"
+    },
+    "WorkSpeed_ACC_up2": {
+      "name_zh": "高速工作 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "工作速度 +15.0%"
+    },
+    "WorkSpeed_ACC_up3": {
+      "name_zh": "高速工作 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "工作速度 +20.0%"
+    },
+    "WorkSpeed_ACC_up4": {
+      "name_zh": "高速工作 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "工作速度 +25.0%"
+    },
+    "WorkSuitabilityAddRank_MonsterFarm_1": {
+      "name_zh": "牧场之子",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "牧场的工作适应性+1"
+    },
+    "WorkSuitabilityAddRank_MonsterFarm_2": {
+      "name_zh": "牧场之主",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "牧场的工作适应性+2"
+    },
+    "WorldTreeDragon": {
+      "name_zh": "恒稳态",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "帕鲁生命值自然恢复量+1000.0% 骑乘期间，玩家受到敌人攻击时不会受到伤害（仍会受到即死效果） 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "WorldTree_ATK": {
+      "name_zh": "双刃圣剑",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "攻击+50.0% 防御-30.0% 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "WorldTree_ATK_DEF": {
+      "name_zh": "破坏神",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "攻击+40.0% 防御+20.0% 最大HP-50.0% 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "WorldTree_CraftSpeed": {
+      "name_zh": "恶魔之手",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "工作速度<NumBlue_13>+</>90.0<NumBlue_13>%</> SAN值下降速度加快<NumRed_13>+15.0%</> 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "WorldTree_DEF": {
+      "name_zh": "守护圣盾",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "防御+50.0% 攻击-30.0% 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "WorldTree_FullStomach": {
+      "name_zh": "神树苗床",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "减少饱腹度下降速度+50.0% 最大生命值-20.0% 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "WorldTree_MoveSpeed": {
+      "name_zh": "次元跳跃",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "移动速度提升<NumBlue_13>+</>50.0<NumBlue_13>%</> 饱腹度下降速度加快<NumRed_13>+15.0%</> 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "WorldTree_Sanity": {
+      "name_zh": "仙人",
+      "tier": "rainbow",
+      "rank": 5,
+      "effect_zh": "减少SAN值下降速度<NumBlue_13>+50.0%</> 工作速度-20.0<NumRed_13>%</> 世界树区域的树木/矿石不会因接近而消失"
+    },
+    "YakushimaDagameBoost_Magic_Equip": {
+      "name_zh": "神圣之力 魔法",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "DamageUpIfEquipped_YakushimaMagicWeapon +20.0%"
+    },
+    "YakushimaDagameBoost_Melee_Equip": {
+      "name_zh": "神圣之力 近战",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "DamageUpIfEquipped_YakushimaMeleeWeapon +20.0%"
+    },
+    "YakushimaDagameBoost_Ranged_Equip": {
+      "name_zh": "神圣之力 远程",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "DamageUpIfEquipped_YakushimaRangedWeapon +20.0%"
+    },
+    "YakushimaDagameBoost_Summon_Equip": {
+      "name_zh": "神圣之力 召唤",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "DamageUpIfEquipped_YakushimaSummonWeapon +20.0%"
+    },
+    "YakushimaProtection_Equip": {
+      "name_zh": "神圣守护",
+      "tier": "red",
+      "rank": -1,
+      "effect_zh": "ForYakushimaDefenceRate +30.0%"
+    },
+    "defense_ACC_up1": {
+      "name_zh": "提升防御 Lv1",
+      "tier": "white",
+      "rank": 1,
+      "effect_zh": "防御 +10.0%"
+    },
+    "defense_ACC_up2": {
+      "name_zh": "提升防御 Lv2",
+      "tier": "gold",
+      "rank": 2,
+      "effect_zh": "防御 +15.0%"
+    },
+    "defense_ACC_up3": {
+      "name_zh": "提升防御 Lv3",
+      "tier": "gold",
+      "rank": 3,
+      "effect_zh": "防御 +20.0%"
+    },
+    "defense_ACC_up4": {
+      "name_zh": "提升防御 Lv4",
+      "tier": "rainbow",
+      "rank": 4,
+      "effect_zh": "防御 +25.0%"
+    }
+  },
+  "aliases": {
+    "魔女": "Witch"
+  }
+}
